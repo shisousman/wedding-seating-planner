@@ -1,0 +1,6 @@
+{
+  "name": "Wedding Seating Planner - Borgo Musolino",
+  "description": "Interactive guest seating allocation and printable floorplan planner for weddings at Borgo Musolino Resort.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

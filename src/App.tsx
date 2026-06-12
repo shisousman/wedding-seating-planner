@@ -165,7 +165,7 @@ export default function App() {
   return (
     <div className="min-h-screen bg-stone-100 text-slate-800 flex flex-col font-sans antialiased">
       {/* 1. Header Navigation Workspace */}
-      <header className="bg-white border-b border-stone-200 py-4 px-4 shadow-sm select-none">
+      <header className="bg-emerald-950 border-b border-emerald-900 py-4 px-4 shadow-md select-none">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
           
           {/* Logo & Headline */}
@@ -177,11 +177,11 @@ export default function App() {
                 className="h-16 w-auto object-contain"
               />
             </div>
-            <div className="border-l border-stone-200 pl-4 hidden sm:block">
-              <h1 className="font-display font-bold text-xs text-emerald-950 uppercase tracking-wider">
+            <div className="border-l border-emerald-800 pl-4 hidden sm:block">
+              <h1 className="font-display font-bold text-xs text-amber-200 uppercase tracking-wider">
                 Mappa dei Posti
               </h1>
-              <p className="text-[11px] text-stone-500">
+              <p className="text-[11px] text-emerald-300">
                 Disposizione e Allocazione Invitati al Ricevimento
               </p>
             </div>
@@ -191,18 +191,18 @@ export default function App() {
           <div className="flex items-center gap-2.5 w-full md:w-auto justify-end">
             {/* Search Input bar */}
             <div className="relative max-w-xs w-full hidden sm:block">
-              <Search className="absolute left-3 top-2.5 w-4 h-4 text-stone-400" />
+              <Search className="absolute left-3 top-2.5 w-4 h-4 text-emerald-400" />
               <input
                 type="text"
                 placeholder="Cerca invitati o tavoli..."
-                className="w-full pl-9 pr-3 py-1.5 border border-stone-200 rounded-lg text-xs focus:outline-none focus:ring-2 focus:ring-emerald-700/20 focus:border-emerald-700 bg-stone-50"
+                className="w-full pl-9 pr-3 py-1.5 border border-emerald-800 rounded-lg text-xs text-amber-50 placeholder:text-emerald-400 focus:outline-none focus:ring-2 focus:ring-amber-400/30 focus:border-amber-400 bg-emerald-900/60"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
               />
               {searchQuery && (
                 <button
                   onClick={() => setSearchQuery('')}
-                  className="absolute right-2.5 top-2 py-0.5 text-stone-400 hover:text-stone-600"
+                  className="absolute right-2.5 top-2 py-0.5 text-emerald-400 hover:text-amber-200"
                 >
                   <X className="w-3.5 h-3.5" />
                 </button>
@@ -215,15 +215,15 @@ export default function App() {
                 setSelectedSeatId(null);
                 setPrintMode(true);
               }}
-              className="py-1.5 px-4 bg-emerald-800 hover:bg-emerald-900 text-white text-xs font-bold rounded-lg transition-all shadow-md flex items-center justify-center gap-1.5 select-none"
+              className="py-1.5 px-4 bg-amber-500 hover:bg-amber-400 text-emerald-950 text-xs font-bold rounded-lg transition-all shadow-md flex items-center justify-center gap-1.5 select-none"
             >
-              <Printer className="w-3.5 h-3.5 text-white" /> Esporta PDF Planimetria
+              <Printer className="w-3.5 h-3.5 text-emerald-950" /> Esporta PDF Planimetria
             </button>
 
             {/* Hard Reset Layout */}
             <button
               onClick={handleClearAllSeats}
-              className="p-2 border border-slate-200 text-slate-500 hover:text-slate-800 hover:bg-slate-50 rounded-lg transition-colors border-stone-200"
+              className="p-2 border border-emerald-800 text-emerald-300 hover:text-amber-100 hover:bg-emerald-900 rounded-lg transition-colors"
               title="Azzera mappa posti"
             >
               <RotateCcw className="w-3.5 h-3.5" />
